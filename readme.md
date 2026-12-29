@@ -1,5 +1,5 @@
 > [!NOTE]
-> **Origin:** copied, with its full history, from [anonoymous9423013/anonymous_paper](https://github.com/anonoymous9423013/anonymous_paper) on December 28, 2026, at 20:35:02 EST (01:35:02 UTC on December 29), at commit [`205a03e`](https://github.com/anonoymous9423013/anonymous_paper/commit/205a03ed2e98).
+> **Origin:** copied from the paper's (anonymous) repository, [anonoymous9423013/anonymous_paper](https://github.com/anonoymous9423013/anonymous_paper), on December 28, 2026.
 >
 > **Paper:** Mohammad Hossein Amini, Shervin Naseri, Shiva Nejati. "Evaluating the Impact of Flaky Simulators on Testing Autonomous Driving Systems". Empirical Software Engineering (EMSE) 29(2), 2024.
 
