@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Origin:** copied, with its full history, from [anonoymous9423013/anonymous_paper](https://github.com/anonoymous9423013/anonymous_paper) on December 28, 2026, at 20:35:02 EST (01:35:02 UTC on December 29), at commit [`205a03e`](https://github.com/anonoymous9423013/anonymous_paper/commit/205a03ed2e98).
+>
+> **Paper:** Mohammad Hossein Amini, Shervin Naseri, Shiva Nejati. "Evaluating the Impact of Flaky Simulators on Testing Autonomous Driving Systems". Empirical Software Engineering (EMSE) 29(2), 2024.
+
 # Evaluating the Impact of Flaky Simulators on Testing Autonomous Driving Systems
 
 This repository contains the code and datasets used in the paper "Evaluating the Impact of Flaky Simulators on Testing Autonomous Driving Systems". The paper presents a comprehensive study on test flakiness for simulation-based testing of autonomous driving systems (ADS) and investigates the impact of flaky ADS simulations on automated testing that relies on randomized algorithms. The paper also explores the effectiveness of machine learning (ML) in accurately identifying flaky ADS tests in a cost-effective manner.
